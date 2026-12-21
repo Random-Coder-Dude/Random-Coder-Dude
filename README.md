@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./header.svg" alt="Random-Coder-Dude" width="100%" />
+  <img src="./header.png" alt="Random-Coder-Dude" width="100%" />
 </div>
 
 ### Featured Projects
