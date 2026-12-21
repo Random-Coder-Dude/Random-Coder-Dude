@@ -1,114 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900" height="1120" viewBox="0 0 900 1120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0e14"/>
+      <stop offset="1" stop-color="#101522"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#55d6ff"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1b2636" stroke-width="0.7"/>
+    </pattern>
+    <style>
+      .mono { font-family: "JetBrains Mono", "Fira Code", "DejaVu Sans Mono", monospace; }
+      .muted { fill: #718096; }
+      .body { fill: #c5d0e0; }
+      .bright { fill: #edf4ff; }
+      .cyan { fill: #55d6ff; }
+      .violet { fill: #a78bfa; }
+      .orange { fill: #ffad66; }
+      .green { fill: #7ee0b5; }
+      .line { stroke: #29364a; stroke-width: 1; }
+      .panel { fill: #101722; stroke: #34445c; stroke-width: 1.2; }
+      .tag { fill: #111d2b; stroke: #3b7894; stroke-width: 1; }
+      .tag-v { fill: #171629; stroke: #68549a; stroke-width: 1; }
+      .small { font-size: 11px; }
+      .label { font-size: 12px; letter-spacing: 1.1px; }
+    </style>
+  </defs>
 
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="475" viewBox="0 0 900 475">
-  <!-- Outer Card -->
-  <rect width="900" height="475" rx="14" fill="#181825" stroke="#313244" stroke-width="1.5"/>
+  <!-- Background and technical grid -->
+  <rect width="900" height="1120" fill="url(#bg)"/>
+  <rect width="900" height="1120" fill="url(#grid)" opacity=".34"/>
+  <path d="M0 0H900V1120H0Z" fill="none" stroke="#34445c" stroke-width="2"/>
 
-  <!-- Window Titlebar -->
-  <circle cx="26" cy="24" r="6" fill="#f38ba8"/>
-  <circle cx="46" cy="24" r="6" fill="#f9e2af"/>
-  <circle cx="66" cy="24" r="6" fill="#a6e3a1"/>
-  <text x="450" y="28" text-anchor="middle" fill="#6c7086" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-    random-coder-dude@ryoku-dev ~ zsh
+  <!-- Terminal / compositor header: deliberately not macOS chrome -->
+  <rect x="0" y="0" width="900" height="44" fill="#0d121b"/>
+  <path d="M0 44H900" class="line"/>
+  <rect x="22" y="15" width="12" height="12" fill="none" stroke="#55d6ff" stroke-width="1.5"/>
+  <path d="M25 21H31M28 18V24" stroke="#55d6ff" stroke-width="1"/>
+  <text x="48" y="28" class="mono muted" font-size="12">TTY 01  /  HYPRLAND SESSION</text>
+  <text x="450" y="28" class="mono body" font-size="12" text-anchor="middle">random-coder-dude@ryoku</text>
+  <text x="878" y="28" class="mono cyan" font-size="12" text-anchor="end">zsh  ▸</text>
+
+  <!-- Identity -->
+  <text x="32" y="82" class="mono cyan label">[ SYSTEM.IDENTITY ]</text>
+  <text x="32" y="132" class="mono bright" font-size="38" font-weight="700">Random-Coder-Dude</text>
+  <text x="32" y="162" class="mono body" font-size="15">Robotics &amp; Systems Developer</text>
+  <text x="32" y="188" class="mono muted" font-size="12">
+    FRC TEAM <tspan class="cyan">1403</tspan>
+    <tspan dx="14">/</tspan>
+    <tspan dx="14">LINUX + WAYLAND</tspan>
+    <tspan dx="14">/</tspan>
+    <tspan dx="14">SOFTWARE + HARDWARE</tspan>
   </text>
-  <line x1="16" y1="42" x2="884" y2="42" stroke="#313244" stroke-width="1"/>
 
-  <!-- Main Header & Subtitle -->
-  <text x="32" y="82" fill="#89b4fa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="bold">
-    Random-Coder-Dude
-  </text>
-  <text x="32" y="108" fill="#cdd6f4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
-    Robotics &amp; Systems Developer
-    <tspan fill="#6c7086"> • </tspan>
-    <tspan fill="#a6e3a1">FRC Team 1403</tspan>
-    <tspan fill="#6c7086"> • </tspan>
-    <tspan fill="#cba6f7">Ryoku on NixOS</tspan>
-  </text>
+  <!-- Sharp identity mark -->
+  <path d="M790 76L858 76L824 144Z" fill="none" stroke="url(#accent)" stroke-width="2"/>
+  <path d="M808 119L824 88L840 119" fill="none" stroke="#55d6ff" stroke-width="1.5"/>
+  <path d="M824 144V166" stroke="#a78bfa" stroke-width="2"/>
+  <text x="824" y="184" class="mono muted small" text-anchor="middle">1403</text>
 
-  <!-- Colored Stack Pills -->
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="bold">
-    <rect x="32" y="126" width="76" height="26" rx="6" fill="#1e1e2e" stroke="#89b4fa" stroke-width="1"/>
-    <text x="70" y="143" text-anchor="middle" fill="#89b4fa">NixOS</text>
+  <path d="M32 211H868" class="line"/>
 
-    <rect x="118" y="126" width="102" height="26" rx="6" fill="#1e1e2e" stroke="#74c7ec" stroke-width="1"/>
-    <text x="169" y="143" text-anchor="middle" fill="#74c7ec">Arch Linux</text>
-
-    <rect x="230" y="126" width="76" height="26" rx="6" fill="#1e1e2e" stroke="#cba6f7" stroke-width="1"/>
-    <text x="268" y="143" text-anchor="middle" fill="#cba6f7">Kotlin</text>
-
-    <rect x="316" y="126" width="64" height="26" rx="6" fill="#1e1e2e" stroke="#fab387" stroke-width="1"/>
-    <text x="348" y="143" text-anchor="middle" fill="#fab387">Java</text>
-
-    <rect x="390" y="126" width="58" height="26" rx="6" fill="#1e1e2e" stroke="#f38ba8" stroke-width="1"/>
-    <text x="419" y="143" text-anchor="middle" fill="#f38ba8">C++</text>
-
-    <rect x="458" y="126" width="76" height="26" rx="6" fill="#1e1e2e" stroke="#f9e2af" stroke-width="1"/>
-    <text x="496" y="143" text-anchor="middle" fill="#f9e2af">Python</text>
-
-    <rect x="544" y="126" width="76" height="26" rx="6" fill="#1e1e2e" stroke="#a6e3a1" stroke-width="1"/>
-    <text x="582" y="143" text-anchor="middle" fill="#a6e3a1">Neovim</text>
+  <!-- Toolchain -->
+  <text x="32" y="239" class="mono violet label">[ TOOLCHAIN ]</text>
+  <g class="mono" font-size="12">
+    <rect x="32" y="254" width="82" height="29" class="tag"/>
+    <text x="73" y="273" text-anchor="middle" class="cyan">NixOS</text>
+    <rect x="123" y="254" width="112" height="29" class="tag"/>
+    <text x="179" y="273" text-anchor="middle" class="cyan">Arch Linux</text>
+    <rect x="244" y="254" width="83" height="29" class="tag-v"/>
+    <text x="285" y="273" text-anchor="middle" class="violet">Kotlin</text>
+    <rect x="336" y="254" width="72" height="29" class="tag"/>
+    <text x="372" y="273" text-anchor="middle" class="body">Java</text>
+    <rect x="417" y="254" width="67" height="29" class="tag"/>
+    <text x="450" y="273" text-anchor="middle" class="body">C++</text>
+    <rect x="493" y="254" width="82" height="29" class="tag"/>
+    <text x="534" y="273" text-anchor="middle" class="body">Python</text>
+    <rect x="584" y="254" width="91" height="29" class="tag-v"/>
+    <text x="629" y="273" text-anchor="middle" class="violet">Neovim</text>
+    <rect x="684" y="254" width="100" height="29" class="tag"/>
+    <text x="734" y="273" text-anchor="middle" class="cyan">Wayland</text>
   </g>
 
-  <line x1="32" y1="168" x2="868" y2="168" stroke="#313244" stroke-width="1"/>
+  <path d="M32 305H868" class="line"/>
 
-  <!-- 2x2 Project Grid -->
+  <!-- Runtime facts -->
+  <text x="32" y="333" class="mono violet label">[ RUNTIME ]</text>
+  <g class="mono" font-size="12">
+    <text x="32" y="360" class="muted">OS</text>
+    <text x="104" y="360" class="body">NixOS / Arch Linux</text>
+    <text x="330" y="360" class="muted">SHELL</text>
+    <text x="402" y="360" class="body">zsh</text>
+    <text x="520" y="360" class="muted">EDITOR</text>
+    <text x="600" y="360" class="body">Neovim</text>
 
-  <!-- Card 1: Nurikabe -->
-  <rect x="32" y="184" width="410" height="126" rx="10" fill="#1e1e2e" stroke="#313244" stroke-width="1"/>
-  <text x="48" y="210" fill="#89b4fa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold">
-    Nurikabe (塗壁)
-  </text>
-  <text x="48" y="232" fill="#bac2de" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-    Code-driven FRC dashboard runtime built on
-  </text>
-  <text x="48" y="249" fill="#bac2de" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-    Kotlin, Skiko (Skia), and WPILib NT4.
-  </text>
-  <text x="48" y="286" fill="#a6e3a1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="bold">
-    Kotlin • Skiko • NT4 • jpackage
-  </text>
+    <text x="32" y="386" class="muted">LANG</text>
+    <text x="104" y="386" class="body">C · C++ · Java · Kotlin · Python</text>
+    <text x="520" y="386" class="muted">FOCUS</text>
+    <text x="600" y="386" class="body">Robotics / Systems</text>
+  </g>
 
-  <!-- Card 2: Shinigami -->
-  <rect x="458" y="184" width="410" height="126" rx="10" fill="#1e1e2e" stroke="#313244" stroke-width="1"/>
-  <text x="474" y="210" fill="#f38ba8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold">
-    Shinigami (死神)
-  </text>
-  <text x="474" y="232" fill="#bac2de" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-    Post-match .wpilog predictive hardware reaper
-  </text>
-  <text x="474" y="249" fill="#bac2de" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-    for motor drift, battery R_int &amp; CAN health.
-  </text>
-  <text x="474" y="286" fill="#fab387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="bold">
-    Kotlin • wpiutil • OLS Math • Skiko
-  </text>
+  <path d="M32 411H868" class="line"/>
 
-  <!-- Card 3: FRC Team 1403 -->
-  <rect x="32" y="324" width="410" height="126" rx="10" fill="#1e1e2e" stroke="#313244" stroke-width="1"/>
-  <text x="48" y="350" fill="#f9e2af" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold">
-    FRC Team 1403 — Robot2026
-  </text>
-  <text x="48" y="372" fill="#bac2de" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-    2026 competition robot code (40-18-0 record,
-  </text>
-  <text x="48" y="389" fill="#bac2de" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-    Robbinsville Winner, DCMP Alliance 3 Capt).
-  </text>
-  <text x="48" y="426" fill="#74c7ec" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="bold">
-    WPILib • Java • Cougar Robotics
-  </text>
+  <!-- Project directory heading -->
+  <text x="32" y="444" class="mono cyan" font-size="17" font-weight="700">&gt; PROJECTS</text>
+  <text x="868" y="444" class="mono muted small" text-anchor="end">4 ENTRIES  /  ~/workspace</text>
 
-  <!-- Card 4: Ryoku on NixOS -->
-  <rect x="458" y="324" width="410" height="126" rx="10" fill="#1e1e2e" stroke="#313244" stroke-width="1"/>
-  <text x="474" y="350" fill="#cba6f7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="bold">
-    Ryoku on NixOS
-  </text>
-  <text x="474" y="372" fill="#bac2de" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-    Official declarative NixOS port of the Ryoku
-  </text>
-  <text x="474" y="389" fill="#bac2de" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
-    desktop shell — For the sake of power &amp; beauty.
-  </text>
-  <text x="474" y="426" fill="#89b4fa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="bold">
-    Nix • Quickshell • Wayland
-  </text>
+  <!-- Project 01: Nurikabe -->
+  <rect x="32" y="465" width="836" height="132" class="panel"/>
+  <path d="M32 465H868" stroke="#55d6ff" stroke-width="2"/>
+  <text x="52" y="491" class="mono cyan small">01  /  DASHBOARD.RUNTIME</text>
+  <text x="52" y="521" class="mono bright" font-size="21" font-weight="700">Nurikabe <tspan class="muted" font-size="15">(塗壁)</tspan></text>
+  <text x="52" y="547" class="mono body" font-size="12">Code-driven FRC dashboard runtime built on</text>
+  <text x="52" y="566" class="mono body" font-size="12">Kotlin, Skiko (Skia), and WPILib NT4.</text>
+  <text x="52" y="584" class="mono cyan small">KOTLIN  /  SKIKO  /  NT4  /  JPACKAGE</text>
+  <path d="M700 482V580" class="line"/>
+  <text x="724" y="509" class="mono muted small">SOURCE</text>
+  <text x="724" y="534" class="mono cyan" font-size="12">GITHUB ↗</text>
+  <text x="724" y="558" class="mono body small">Random-Coder-Dude</text>
+  <text x="724" y="575" class="mono body small">/Nurikabe</text>
+
+  <!-- Project 02: Shinigami -->
+  <rect x="32" y="612" width="836" height="132" class="panel"/>
+  <path d="M32 612H868" stroke="#a78bfa" stroke-width="2"/>
+  <text x="52" y="638" class="mono violet small">02  /  HARDWARE.ANALYTICS</text>
+  <text x="52" y="668" class="mono bright" font-size="21" font-weight="700">Shinigami <tspan class="muted" font-size="15">(死神)</tspan></text>
+  <text x="52" y="694" class="mono body" font-size="12">Post-match .wpilog predictive hardware reaper</text>
+  <text x="52" y="713" class="mono body" font-size="12">for motor drift, battery R_int &amp; CAN health.</text>
+  <text x="52" y="731" class="mono violet small">KOTLIN  /  WPIUTIL  /  OLS MATH  /  SKIKO</text>
+  <path d="M700 629V727" class="line"/>
+  <text x="724" y="656" class="mono muted small">SOURCE</text>
+  <text x="724" y="681" class="mono violet" font-size="12">GITHUB ↗</text>
+  <text x="724" y="705" class="mono body small">Random-Coder-Dude</text>
+  <text x="724" y="722" class="mono body small">/Shinigami</text>
+
+  <!-- Project 03: Robot2026 -->
+  <rect x="32" y="759" width="836" height="132" class="panel"/>
+  <path d="M32 759H868" stroke="#ffad66" stroke-width="2"/>
+  <text x="52" y="785" class="mono orange small">03  /  COMPETITION.ROBOT</text>
+  <text x="52" y="815" class="mono bright" font-size="21" font-weight="700">FRC Team 1403 — Robot2026</text>
+  <text x="52" y="841" class="mono body" font-size="12">2026 competition robot code · 40-18-0 record</text>
+  <text x="52" y="860" class="mono body" font-size="12">Robbinsville Winner · DCMP Alliance 3 Captain</text>
+  <text x="52" y="878" class="mono orange small">WPILIB  /  JAVA  /  COUGAR ROBOTICS</text>
+  <path d="M700 776V874" class="line"/>
+  <text x="724" y="803" class="mono muted small">SOURCE</text>
+  <text x="724" y="828" class="mono orange" font-size="12">GITHUB ↗</text>
+  <text x="724" y="852" class="mono body small">FRC-Team-1403</text>
+  <text x="724" y="869" class="mono body small">/Robot2026</text>
+
+  <!-- Project 04: Ryoku -->
+  <rect x="32" y="906" width="836" height="132" class="panel"/>
+  <path d="M32 906H868" stroke="#a78bfa" stroke-width="2"/>
+  <text x="52" y="932" class="mono violet small">04  /  DESKTOP.ENVIRONMENT</text>
+  <text x="52" y="962" class="mono bright" font-size="21" font-weight="700">Ryoku on NixOS</text>
+  <text x="52" y="988" class="mono body" font-size="12">Official declarative NixOS port of the Ryoku</text>
+  <text x="52" y="1007" class="mono body" font-size="12">desktop shell — for the sake of power &amp; beauty.</text>
+  <text x="52" y="1025" class="mono violet small">NIX  /  QUICKSHELL  /  WAYLAND</text>
+  <path d="M700 923V1021" class="line"/>
+  <text x="724" y="950" class="mono muted small">SOURCE</text>
+  <text x="724" y="975" class="mono violet" font-size="12">GITHUB ↗</text>
+  <text x="724" y="999" class="mono body small">Ryoku-dev</text>
+  <text x="724" y="1016" class="mono body small">/Ryoku-on-NixOS</text>
+
+  <!-- Footer -->
+  <path d="M32 1060H868" class="line"/>
+  <text x="32" y="1090" class="mono muted small">random-coder-dude  ::  END_OF_DIRECTORY</text>
+  <text x="868" y="1090" class="mono green small" text-anchor="end">SESSION: ONLINE  ●</text>
 </svg>
