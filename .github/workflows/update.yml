@@ -1,0 +1,44 @@
+name: Update Profile Fastfetch Card
+
+on:
+  push:
+    branches: [ main, master ]
+    paths:
+      - 'avatar.png'
+      - 'generate_card.py'
+      - '.github/workflows/update-profile.yml'
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-card:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: pip install pillow
+
+      - name: Generate profile-card.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python generate_card.py
+
+      - name: Commit updated SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add profile-card.svg
+          git diff --cached --quiet || git commit -m "Update profile-card.svg"
+          git push
