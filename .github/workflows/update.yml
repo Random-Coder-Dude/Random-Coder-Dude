@@ -4,7 +4,7 @@ on:
   push:
     branches: [ main, master ]
     paths:
-      - 'avatar.png'
+      - 'ascii.txt'
       - 'generate_card.py'
       - '.github/workflows/update-profile.yml'
   schedule:
@@ -26,19 +26,16 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install Pillow
-        run: pip install pillow
-
-      - name: Generate profile-card.svg
+      - name: Generate terminal SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-        run: python generateCard.py
+        run: python generate_card.py
 
-      - name: Commit updated SVG
+      - name: Commit updated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@https://github.com"
-          git add profile-card.svg
-          git diff --cached --quiet || git commit -m "Update profile-card.svg"
+          git add terminal/profile-dark.svg terminal/profile-light.svg
+          git diff --cached --quiet || git commit -m "Update terminal profile SVGs"
           git push
