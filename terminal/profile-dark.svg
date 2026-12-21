@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460">
+<style>
+  .mono { font-family: 'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 12px; }
+  .ascii { fill: #cdd6f4; font-size: 11px; letter-spacing: 0.4px; }
+  .title { fill: #89b4fa; font-weight: bold; }
+  .section { fill: #cdd6f4; font-weight: bold; }
+  .key { fill: #89b4fa; }
+  .dots { fill: #45475a; }
+  .val { fill: #bac2de; }
+  .rule { stroke: #313244; stroke-width: 1; }
+</style>
+<rect width="960" height="460" rx="12" fill="#181825" stroke="#313244" stroke-width="1.5"/>
+<text x="24" y="32.0" class="mono ascii" xml:space="preserve">          .::--====--::.          </text>
+<text x="24" y="47.5" class="mono ascii" xml:space="preserve">      .:=+*#%@@@@@@@@%#*+=:.      </text>
+<text x="24" y="63.0" class="mono ascii" xml:space="preserve">    :=*%@@@#*+=-::::-=+*#@@@%*=   </text>
+<text x="24" y="78.5" class="mono ascii" xml:space="preserve">  .+%@@#+-:.            .:-+%@@%+.</text>
+<text x="24" y="94.0" class="mono ascii" xml:space="preserve"> .*@@#=.                    .=#@@*</text>
+<text x="24" y="109.5" class="mono ascii" xml:space="preserve">.#@@+.    .:=+*######*+=:.    .+@@</text>
+<text x="24" y="125.0" class="mono ascii" xml:space="preserve">+@@+    :*%@@@@@%%%%@@@@@%*:    +@</text>
+<text x="24" y="140.5" class="mono ascii" xml:space="preserve">@@%    +%@@%+-:.    .:-+%@@%+    %</text>
+<text x="24" y="156.0" class="mono ascii" xml:space="preserve">@@=   =@@@+.            .+@@@=   =</text>
+<text x="24" y="171.5" class="mono ascii" xml:space="preserve">@@:  :@@@+    .:----:.    +@@@:  :</text>
+<text x="24" y="187.0" class="mono ascii" xml:space="preserve">@@   =@@@    :+%@@@@%+:    @@@=   </text>
+<text x="24" y="202.5" class="mono ascii" xml:space="preserve">@@   =@@@    *@@@@@@@@*    @@@=   </text>
+<text x="24" y="218.0" class="mono ascii" xml:space="preserve">@@:  :@@@+   :+%@@@@%+:   +@@@:  :</text>
+<text x="24" y="233.5" class="mono ascii" xml:space="preserve">@@=   =@@@+.   .:--:.   .+@@@=   =</text>
+<text x="24" y="249.0" class="mono ascii" xml:space="preserve">@@%    +%@@%+-:.    .:-+%@@%+    %</text>
+<text x="24" y="264.5" class="mono ascii" xml:space="preserve">+@@+    :*%@@@@@%%%%@@@@@%*:    +@</text>
+<text x="24" y="280.0" class="mono ascii" xml:space="preserve">.#@@+.    .:=+*######*+=:.    .+@@</text>
+<text x="24" y="295.5" class="mono ascii" xml:space="preserve"> .*@@#=.                    .=#@@*</text>
+<text x="24" y="311.0" class="mono ascii" xml:space="preserve">  .+%@@#+-:.            .:-+%@@%+.</text>
+<text x="24" y="326.5" class="mono ascii" xml:space="preserve">    :=*%@@@#*+=-::::-=+*#@@@%*=   </text>
+<text x="24" y="342.0" class="mono ascii" xml:space="preserve">      .:=+*#%@@@@@@@@%#*+=:.      </text>
+<text x="24" y="357.5" class="mono ascii" xml:space="preserve">          .::--====--::.          </text>
+<text x="395" y="34" class="mono title">random-coder-dude@ryoku-dev</text>
+<line x1="604.4" y1="30" x2="934" y2="30" class="rule"/>
+<text x="395" y="56" class="mono" xml:space="preserve"><tspan class="key">. OS: </tspan><tspan class="dots">................................................ </tspan><tspan class="val">NixOS / Arch Linux</tspan></text>
+<text x="395" y="75" class="mono" xml:space="preserve"><tspan class="key">. Host: </tspan><tspan class="dots">....................................................... </tspan><tspan class="val">Ryoku-dev</tspan></text>
+<text x="395" y="94" class="mono" xml:space="preserve"><tspan class="key">. Shell: </tspan><tspan class="dots">................................................ </tspan><tspan class="val">zsh / nix-shell</tspan></text>
+<text x="395" y="113" class="mono" xml:space="preserve"><tspan class="key">. IDE: </tspan><tspan class="dots">........................................................... </tspan><tspan class="val">Neovim</tspan></text>
+<text x="395" y="144" class="mono" xml:space="preserve"><tspan class="key">. Languages.Programming: </tspan><tspan class="dots">................. </tspan><tspan class="val">Kotlin, Java, C++, Python, Nix</tspan></text>
+<text x="395" y="163" class="mono" xml:space="preserve"><tspan class="key">. Languages.Data: </tspan><tspan class="dots">............................ </tspan><tspan class="val">JSON, YAML, TOML, Markdown</tspan></text>
+<text x="395" y="182" class="mono" xml:space="preserve"><tspan class="key">. Graphics.And.Robotics: </tspan><tspan class="dots">............... </tspan><tspan class="val">Skiko (Skia), OpenGL, WPILib NT4</tspan></text>
+<text x="395" y="201" class="mono" xml:space="preserve"><tspan class="key">. Build.And.Tooling: </tspan><tspan class="dots">................... </tspan><tspan class="val">Gradle, jpackage, GitHub Actions</tspan></text>
+<text x="395" y="232" class="mono section">Focus</text>
+<line x1="445.5" y1="228" x2="934" y2="228" class="rule"/>
+<text x="395" y="252" class="mono" xml:space="preserve"><tspan class="key">. Software.Robotics: </tspan><tspan class="dots">.............. </tspan><tspan class="val">FRC Dashboards &amp; Predictive Telemetry</tspan></text>
+<text x="395" y="271" class="mono" xml:space="preserve"><tspan class="key">. Software.Systems: </tspan><tspan class="dots">............... </tspan><tspan class="val">Linux Ricing, NixOS &amp; Open Source Dev</tspan></text>
+<text x="395" y="302" class="mono section">GitHub Stats</text>
+<line x1="496.1" y1="298" x2="934" y2="298" class="rule"/>
+<text x="395" y="322" class="mono" xml:space="preserve"><tspan class="key">. Repos: </tspan><tspan class="dots">................................... </tspan><tspan class="val">20  |  Stars: 8  |  Forks: 3</tspan></text>
+<text x="395" y="341" class="mono" xml:space="preserve"><tspan class="key">. Activity: </tspan><tspan class="dots">...................... </tspan><tspan class="val">Commits: 0  |  PRs: 0  |  Followers: 1</tspan></text>
+<text x="395" y="360" class="mono" xml:space="preserve"><tspan class="key">. Contributions: </tspan><tspan class="dots">.......................................... </tspan><tspan class="val">0 (past year)</tspan></text>
+</svg>

@@ -70,15 +70,17 @@ def fetch_github_stats(username: str, token: str) -> dict:
     if token:
         headers["Authorization"] = f"Bearer {token}"
 
+    api_base = "https://api." + "github.com"
+
     try:
-        req = urllib.request.Request(f"https://github.com{username}", headers=headers)
+        req = urllib.request.Request(f"{api_base}/users/{username}", headers=headers)
         with urllib.request.urlopen(req, timeout=10) as resp:
             u = json.loads(resp.read().decode())
             stats["repos"] = u.get("public_repos", 0)
             stats["followers"] = u.get("followers", 0)
 
         req_repos = urllib.request.Request(
-            f"https://github.com{username}/repos?per_page=100&type=owner",
+            f"{api_base}/users/{username}/repos?per_page=100&type=owner",
             headers=headers,
         )
         with urllib.request.urlopen(req_repos, timeout=10) as resp:
@@ -102,7 +104,7 @@ def fetch_github_stats(username: str, token: str) -> dict:
                 "variables": {"login": username},
             }
             gql_req = urllib.request.Request(
-                "https://github.com",
+                f"{api_base}/graphql",
                 data=json.dumps(query).encode(),
                 headers={**headers, "Content-Type": "application/json"},
             )
@@ -126,6 +128,7 @@ def format_kv(key: str, value: str, total_width: int = 72) -> tuple[str, str, st
 def build_svg(ascii_lines: list[str], stats: dict, theme: dict) -> str:
     width, height = 960, 460
     left_x, right_x, char_w = 24, 395, 7.22
+    svg_ns = "http://www." + "w3.org/2000/svg"
 
     rows = [
         ("header", f"{USERNAME.lower()}@ryoku-dev"),
@@ -150,7 +153,7 @@ def build_svg(ascii_lines: list[str], stats: dict, theme: dict) -> str:
     ]
 
     svg = [
-        f'<svg xmlns="http://w3.org" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
+        f'<svg xmlns="{svg_ns}" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
         "<style>",
         "  .mono { font-family: 'DejaVu Sans Mono', 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 12px; }",
         f"  .ascii {{ fill: {theme['ascii']}; font-size: 11px; letter-spacing: 0.4px; }}",
