@@ -1,0 +1,44 @@
+<svg xmlns="http://w3.org" width="900" height="175" viewBox="0 0 900 175">
+  <rect width="900" height="175" rx="14" fill="#181825" stroke="#313244" stroke-width="1.5"/>
+
+  <!-- Window controls -->
+  <circle cx="26" cy="24" r="6" fill="#f38ba8"/>
+  <circle cx="46" cy="24" r="6" fill="#f9e2af"/>
+  <circle cx="66" cy="24" r="6" fill="#a6e3a1"/>
+  <text x="450" y="28" text-anchor="middle" fill="#6c7086" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">
+    random-coder-dude@ryoku-dev ~ zsh
+  </text>
+  <line x1="16" y1="42" x2="884" y2="42" stroke="#313244" stroke-width="1"/>
+
+  <!-- Main Title & Tagline -->
+  <text x="32" y="82" fill="#89b4fa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="bold">
+    Random-Coder-Dude
+  </text>
+  <text x="32" y="108" fill="#cdd6f4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+    Robotics &amp; Systems Developer  <tspan fill="#6c7086">•</tspan>  <tspan fill="#a6e3a1">FRC Team 1403</tspan>  <tspan fill="#6c7086">•</tspan>  <tspan fill="#cba6f7">Ryoku on NixOS</tspan>
+  </text>
+
+  <!-- Colored Stack Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="bold">
+    <rect x="32" y="126" width="76" height="26" rx="6" fill="#1e1e2e" stroke="#89b4fa" stroke-width="1"/>
+    <text x="70" y="143" text-anchor="middle" fill="#89b4fa">NixOS</text>
+
+    <rect x="118" y="126" width="102" height="26" rx="6" fill="#1e1e2e" stroke="#74c7ec" stroke-width="1"/>
+    <text x="169" y="143" text-anchor="middle" fill="#74c7ec">Arch Linux</text>
+
+    <rect x="230" y="126" width="76" height="26" rx="6" fill="#1e1e2e" stroke="#cba6f7" stroke-width="1"/>
+    <text x="268" y="143" text-anchor="middle" fill="#cba6f7">Kotlin</text>
+
+    <rect x="316" y="126" width="64" height="26" rx="6" fill="#1e1e2e" stroke="#fab387" stroke-width="1"/>
+    <text x="348" y="143" text-anchor="middle" fill="#fab387">Java</text>
+
+    <rect x="390" y="126" width="58" height="26" rx="6" fill="#1e1e2e" stroke="#f38ba8" stroke-width="1"/>
+    <text x="419" y="143" text-anchor="middle" fill="#f38ba8">C++</text>
+
+    <rect x="458" y="126" width="76" height="26" rx="6" fill="#1e1e2e" stroke="#f9e2af" stroke-width="1"/>
+    <text x="496" y="143" text-anchor="middle" fill="#f9e2af">Python</text>
+
+    <rect x="544" y="126" width="76" height="26" rx="6" fill="#1e1e2e" stroke="#a6e3a1" stroke-width="1"/>
+    <text x="582" y="143" text-anchor="middle" fill="#a6e3a1">Neovim</text>
+  </g>
+</svg>

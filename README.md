@@ -1,14 +1,6 @@
 <div align="center">
-
-# Random-Coder-Dude
-
-**Robotics & Systems Developer** • **FRC Team 1403** • **Ryoku on NixOS**
-
-`NixOS` • `Arch Linux` • `Kotlin` • `Java` • `C++` • `Python` • `Neovim`
-
+  <img src="./header.svg" alt="Random-Coder-Dude" width="100%" />
 </div>
-
----
 
 ### Featured Projects
 
